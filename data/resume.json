@@ -1,0 +1,40 @@
+{
+  "name": "Your Name",
+  "title": "Software Developer",
+
+  "summary": "Software developer and artist with interests in web development, creative technology, and digital illustration.",
+
+  "skills": [
+    "Python",
+    "JavaScript",
+    "HTML",
+    "CSS",
+    "C#",
+    "SQL",
+    "Git",
+    "Linux"
+  ],
+
+  "experience": [
+    {
+      "role": "Software Engineer",
+      "company": "Example Company",
+      "period": "2024 - Present",
+      "description": "Built internal applications and automated business processes."
+    },
+    {
+      "role": "Freelance Artist",
+      "company": "Self Employed",
+      "period": "2020 - Present",
+      "description": "Created digital artwork, commissions, and personal creative projects."
+    }
+  ],
+
+  "education": [
+    {
+      "degree": "B.S. Computer Science",
+      "school": "University Name",
+      "period": "2019 - 2023"
+    }
+  ]
+}

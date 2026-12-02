@@ -1,0 +1,33 @@
+[
+  {
+    "title": "Portfolio Website",
+    "description":
+      "Personal portfolio hosted on GitHub Pages.",
+    "image":
+      "assets/projects/portfolio.png",
+    "github":
+      "https://github.com/yourusername/portfolio",
+    "demo":
+      "https://yourusername.github.io",
+    "tags": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ]
+  },
+
+  {
+    "title": "Dungeon Generator",
+    "description":
+      "Procedural dungeon generation system.",
+    "image":
+      "assets/projects/dungeon.png",
+    "github":
+      "https://github.com/yourusername/dungeon",
+    "demo": "",
+    "tags": [
+      "Python",
+      "Pygame"
+    ]
+  }
+]

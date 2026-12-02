@@ -1,5 +1,5 @@
 {
-  "name": "Your Name",
+  "name": "Kit Mayfield",
   "title": "Software Developer",
 
   "summary": "Software developer and artist with interests in web development, creative technology, and digital illustration.",
@@ -18,8 +18,8 @@
   "experience": [
     {
       "role": "Software Engineer",
-      "company": "Example Company",
-      "period": "2024 - Present",
+      "company": "Freelance",
+      "period": "2023 - Present",
       "description": "Built internal applications and automated business processes."
     },
     {
@@ -32,9 +32,14 @@
 
   "education": [
     {
-      "degree": "B.S. Computer Science",
-      "school": "University Name",
-      "period": "2019 - 2023"
+      "degree": "BS in Physics - Astronomy",
+      "school": "University of Missouri - Columbia",
+      "period": "2026 - Present"
+    },
+    {
+      "degree": "BFA in Painting, Printmaking",
+      "school": "University of Missouri - Columbia",
+      "period": "2010 - 2014"
     }
   ]
 }

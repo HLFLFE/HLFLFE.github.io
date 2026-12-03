@@ -6,9 +6,9 @@
     "image":
       "assets/projects/portfolio.png",
     "github":
-      "https://github.com/yourusername/portfolio",
+      "https://github.com/HLFLFE/portfolio",
     "demo":
-      "https://yourusername.github.io",
+      "https://HLFLFE.github.io",
     "tags": [
       "HTML",
       "CSS",
@@ -23,7 +23,7 @@
     "image":
       "assets/projects/dungeon.png",
     "github":
-      "https://github.com/yourusername/dungeon",
+      "https://github.com/HLFLFE/dungeon",
     "demo": "",
     "tags": [
       "Python",

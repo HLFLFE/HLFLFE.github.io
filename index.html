@@ -6,6 +6,18 @@
     <title>Kit Mayfield | Developer & Artist"</title>
 
     <link rel="stylesheet" href="css/styles.css">
+    <style>
+  #bg-3d-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: 9999;          /* Places it on top of everything. Use -1 to put it behind text */
+    pointer-events: none;   /* Lets users click buttons/links underneath the animation */
+  }
+</style>
+
 </head>
 <body>
 
@@ -176,6 +188,6 @@
 <script src="js/projects.js"></script>
 <script src="js/main.js"></script>
 <script src="js/resume.js"></script>
-
+<script src="3d-rotating-line-object.js"></script>
 </body>
 </html>

@@ -197,3 +197,28 @@ footer {
         font-size: .9rem;
     }
 }
+.resume-item {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 1rem;
+    margin-bottom: 1rem;
+}
+
+.resume-section {
+    margin-bottom: 2rem;
+}
+
+.resume-subtitle {
+    color: var(--muted);
+    margin-bottom: .5rem;
+}
+
+#resume-content > h3:first-child {
+    margin-bottom: 0.25rem;
+}
+
+#resume-content > p:first-of-type {
+    color: var(--accent);
+    margin-bottom: 1rem;
+}

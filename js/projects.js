@@ -28,7 +28,7 @@ async function loadProjects() {
                     <img
                       class="project-image"
                       src="${project.image}"
-                      alt="image pending"
+                      alt="${project.title}"
                     >
 
                     <div class="project-content">

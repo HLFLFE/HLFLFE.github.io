@@ -92,6 +92,9 @@ a {
 
 .hero h1 {
     font-size: 4rem;
+    text-shadow:
+        0 0 10px rgba(0,0,0,.6),
+        0 0 25px rgba(0,0,0,.4);
 }
 
 .hero-text {

@@ -43,6 +43,7 @@ let angle = 0;
 
 function draw() {
   ctx.clearRect(0, 0, canvas.width, canvas.height);
+  ctx.shadowBlur = 0;
 
   // Slow rotation speed
   angle += 0.00015;
@@ -66,20 +67,65 @@ function draw() {
     const scale = size / (finalZ + 4);
     return {
       x: rx * scale + centerX,
-      y: ry * scale + centerY
+      y: ry * scale + centerY,
+      z: finalZ
     };
   });
 
-  ctx.strokeStyle = '#007bff';
-  ctx.lineWidth = 2;
-  edges.forEach((edge) => {
+ctx.lineWidth = 2;
+
+edges.forEach((edge) => {
+
     const start = projected[edge.a];
     const end = projected[edge.b];
+
+    const avgZ =
+        (start.z + end.z) / 2;
+
+const depth =
+    Math.max(-1.5,
+    Math.min(1.5, avgZ));
+
+const t =
+    Math.pow(
+        (depth + 1.5) / 3.0,
+        2
+    );
+
+
+ctx.lineWidth =
+    1 + (t * 2);
+
+const red =
+    Math.floor(37 * (1 - t));
+
+const green =
+    Math.floor(255 * t);
+
+const blue =
+    Math.floor(
+        53 * (1 - t) +
+        255 * t
+    );
+
+ctx.strokeStyle =
+    `rgb(${red}, ${green}, ${blue})`;
+
+ctx.shadowBlur =
+    8 + (t * 25);
+
+ctx.shadowColor =
+    `rgba(0, 255, 255, ${
+        t * 0.3
+    })`;
+
+
     ctx.beginPath();
     ctx.moveTo(start.x, start.y);
     ctx.lineTo(end.x, end.y);
     ctx.stroke();
-  });
+
+});
 
   requestAnimationFrame(draw);
 }

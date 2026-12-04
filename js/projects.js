@@ -28,7 +28,7 @@ async function loadProjects() {
                     <img
                       class="project-image"
                       src="${project.image}"
-                      alt="${project.title}"
+                      alt="image pending"
                     >
 
                     <div class="project-content">
@@ -52,7 +52,7 @@ async function loadProjects() {
 
                            ${
                              project.demo
-                             ? ` | <a href="${project.demo}" target="_blank">Live Demo</a>`
+                             ? ` | <a href="${project.demo}" target="_blank">Respawn</a>`
                              : ""
                            }
 

@@ -2,11 +2,11 @@
   {
     "title": "Portfolio Website",
     "description":
-      "Personal portfolio hosted on GitHub Pages.",
+      "This is where you are, right now!",
     "image":
       "assets/projects/portfolio.png",
     "github":
-      "https://github.com/HLFLFE/portfolio",
+      "https://github.com/HLFLFE/",
     "demo":
       "https://HLFLFE.github.io",
     "tags": [
@@ -17,13 +17,13 @@
   },
 
   {
-    "title": "Dungeon Generator",
+    "title": "Adventures of Io",
     "description":
-      "Procedural dungeon generation system.",
+      "Turn based adventure game.",
     "image":
-      "assets/projects/dungeon.png",
+      "assets/projects/io.png",
     "github":
-      "https://github.com/HLFLFE/dungeon",
+      "https://github.com/HLFLFE/io",
     "demo": "",
     "tags": [
       "Python",
